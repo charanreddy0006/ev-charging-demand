@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# Notebooks & tooling
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+mlruns/
+
+# Data & artifacts
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+models/*.joblib
+models/*.json
+
+# Environment & IDE
+.env
+.vscode/
+.DS_Store
+Thumbs.db
