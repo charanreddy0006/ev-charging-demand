@@ -44,8 +44,10 @@ ev-charging-demand/
 │   └── ev_demand/
 │       ├── __init__.py       # Package metadata & version
 │       └── data_loader.py    # Raw session loader, schema checks & physical bounds
+│       └── aggregation.py    # Hourly demand aggregation & quality report
 ├── tests/
 │   └── test_data_loader.py   # Unit tests for loader & validation logic
+│   └── test_aggregation.py   # Unit tests for hourly aggregation & quality report
 ├── .gitignore                # Python, data, model artifact & IDE ignores
 ├── pyproject.toml            # Dependencies, ruff & pytest configuration
 └── README.md                 # Project documentation & build roadmap
@@ -75,7 +77,7 @@ ruff check .
 |-----|------|-------------|--------|
 | 1 | Dec 17 | Repo scaffold, `pyproject.toml`, `.gitignore`, README baseline | Done |
 | 2 | Dec 18 | Public EV charging session loader & raw schema validation | Done |
-| 3 | Dec 19 | Session-to-hourly demand aggregation & data quality report | Planned |
+| 3 | Dec 19 | Session-to-hourly demand aggregation & data quality report | Done |
 | 4 | Dec 20 | Exploratory analysis notebook & saved demand plots | Planned |
 | 5 | Dec 21 | Leakage-free time-series split & calendar/lag feature module | Planned |
 | 6 | Dec 22 | Naive, seasonal-naive, and Ridge regression baselines | Planned |
@@ -97,4 +99,4 @@ ruff check .
 
 ## Status
 
-Active build in progress (**Day 2 / 15** complete).
+Active build in progress (**Day 3 / 15** complete).
