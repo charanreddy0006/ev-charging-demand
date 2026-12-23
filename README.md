@@ -46,10 +46,12 @@ ev-charging-demand/
 │       └── data_loader.py    # Raw session loader, schema checks & physical bounds
 │       └── aggregation.py    # Hourly demand aggregation & quality report
 │   │   └── eda.py            # EDA summary helpers & demand plotting
+│   │   └── features.py       # Calendar/lag features & chronological split
 ├── tests/
 │   └── test_data_loader.py   # Unit tests for loader & validation logic
 │   └── test_aggregation.py   # Unit tests for hourly aggregation & quality report
 │   └── test_eda.py           # Unit tests for EDA summaries & plots
+│   └── test_features.py      # Unit tests for leakage-free features & split
 ├── .gitignore                # Python, data, model artifact & IDE ignores
 ├── pyproject.toml            # Dependencies, ruff & pytest configuration
 └── README.md                 # Project documentation & build roadmap
@@ -81,7 +83,7 @@ ruff check .
 | 2 | Dec 18 | Public EV charging session loader & raw schema validation | Done |
 | 3 | Dec 19 | Session-to-hourly demand aggregation & data quality report | Done |
 | 4 | Dec 20 | Exploratory analysis notebook & saved demand plots | Done |
-| 5 | Dec 21 | Leakage-free time-series split & calendar/lag feature module | Planned |
+| 5 | Dec 21 | Leakage-free time-series split & calendar/lag feature module | Done |
 | 6 | Dec 22 | Naive, seasonal-naive, and Ridge regression baselines | Planned |
 | 7 | Dec 23 | LightGBM / XGBoost horizon models with MLflow tracking | Planned |
 | 8 | Dec 24 | Quantile forecasting (`p10`, `p50`, `p90`) & peak-hour error audit | Planned |
@@ -101,4 +103,4 @@ ruff check .
 
 ## Status
 
-Active build in progress (**Day 4 / 15** complete).
+Active build in progress (**Day 5 / 15** complete).
