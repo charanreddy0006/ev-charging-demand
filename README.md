@@ -47,11 +47,13 @@ ev-charging-demand/
 │       └── aggregation.py    # Hourly demand aggregation & quality report
 │   │   └── eda.py            # EDA summary helpers & demand plotting
 │   │   └── features.py       # Calendar/lag features & chronological split
+│   │   └── baselines.py      # Naive, seasonal-naive & Ridge regression baselines
 ├── tests/
 │   └── test_data_loader.py   # Unit tests for loader & validation logic
 │   └── test_aggregation.py   # Unit tests for hourly aggregation & quality report
 │   └── test_eda.py           # Unit tests for EDA summaries & plots
 │   └── test_features.py      # Unit tests for leakage-free features & split
+│   └── test_baselines.py     # Unit tests for naive & Ridge baselines
 ├── .gitignore                # Python, data, model artifact & IDE ignores
 ├── pyproject.toml            # Dependencies, ruff & pytest configuration
 └── README.md                 # Project documentation & build roadmap
@@ -84,7 +86,7 @@ ruff check .
 | 3 | Dec 19 | Session-to-hourly demand aggregation & data quality report | Done |
 | 4 | Dec 20 | Exploratory analysis notebook & saved demand plots | Done |
 | 5 | Dec 21 | Leakage-free time-series split & calendar/lag feature module | Done |
-| 6 | Dec 22 | Naive, seasonal-naive, and Ridge regression baselines | Planned |
+| 6 | Dec 22 | Naive, seasonal-naive, and Ridge regression baselines | Done |
 | 7 | Dec 23 | LightGBM / XGBoost horizon models with MLflow tracking | Planned |
 | 8 | Dec 24 | Quantile forecasting (`p10`, `p50`, `p90`) & peak-hour error audit | Planned |
 | 9 | Dec 25 | Feature importance & residual error analysis by station | Planned |
@@ -103,4 +105,4 @@ ruff check .
 
 ## Status
 
-Active build in progress (**Day 5 / 15** complete).
+Active build in progress (**Day 6 / 15** complete).
