@@ -49,6 +49,7 @@ ev-charging-demand/
 │   │   └── features.py       # Calendar/lag features & chronological split
 │   │   └── baselines.py      # Naive, seasonal-naive & Ridge regression baselines
 │   │   └── models.py         # LightGBM forecasting model & optional MLflow
+│   │   └── quantiles.py      # Quantile forecasting & peak-hour error audit
 ├── tests/
 │   └── test_data_loader.py   # Unit tests for loader & validation logic
 │   └── test_aggregation.py   # Unit tests for hourly aggregation & quality report
@@ -56,6 +57,7 @@ ev-charging-demand/
 │   └── test_features.py      # Unit tests for leakage-free features & split
 │   └── test_baselines.py     # Unit tests for naive & Ridge baselines
 │   └── test_models.py      # Unit tests for LightGBM forecasting model
+│   └── test_quantiles.py   # Unit tests for quantile forecasting & peak audit
 ├── .gitignore                # Python, data, model artifact & IDE ignores
 ├── pyproject.toml            # Dependencies, ruff & pytest configuration
 └── README.md                 # Project documentation & build roadmap
@@ -90,7 +92,7 @@ ruff check .
 | 5 | Dec 21 | Leakage-free time-series split & calendar/lag feature module | Done |
 | 6 | Dec 22 | Naive, seasonal-naive, and Ridge regression baselines | Done |
 | 7 | Dec 23 | LightGBM / XGBoost horizon models with MLflow tracking | Done  
-| 8 | Dec 24 | Quantile forecasting (`p10`, `p50`, `p90`) & peak-hour error audit | Planned |
+| 8 | Dec 24 | Quantile forecasting (`p10`, `p50`, `p90`) & peak-hour error audit | Done |
 | 9 | Dec 25 | Feature importance & residual error analysis by station | Planned |
 | 10 | Dec 26 | Model artifact serialization & inference pipeline | Planned |
 | 11 | Dec 27 | FastAPI forecast endpoint (`/health`, `/forecast`) | Planned |
@@ -107,4 +109,4 @@ ruff check .
 
 ## Status
 
-Active build in progress (**Day 7 / 15** complete).
+Active build in progress (**Day 8 / 15** complete).
